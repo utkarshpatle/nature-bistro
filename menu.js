@@ -126,7 +126,7 @@ const menuCategories = [
   {
     name: "Hot and Cool Drinks",
     items: [
-      ["Cold Drinks (Sprite, ThumsUp, Jeera, Maaza, Appy)", "Ask us"],
+      ["Cold Drinks (Fanta, Redbull, Coke, Sprite, ThumsUp, Maaza, Boba)", "Ask us"],
       ["Tea", "30"],
       ["Coffee", "40"],
       ["Black Coffee", "30"],
@@ -134,8 +134,7 @@ const menuCategories = [
       ["Mocktail - Orange, Strawberry, Pineapple, Mix Fruit (Water / Soda)", "55 / 70"],
       ["Mocktail - Mojito, Alphonso, Blue Lagoon, Litchi (Water / Soda)", "70 / 85"],
       ["Milkshake - Oreo / KitKat", "109 / 119"],
-      ["Lemon Soda", "49"],
-      ["***Packaging Charges for Parcel****", "10"]
+      ["Lemon Soda", "49"]
     ]
   },
   {
@@ -166,7 +165,7 @@ const menuCategories = [
     name: "Seasonal Vegetable",
     items: [
       ["Sev Tamatar", "179"],
-      ["Sev Bhaji(Milk)", "189"],
+      ["Sev Bhaji(Milk)", "229"],
       ["Chhole Masala (Spicy)", "179"],      
       ["Aloo Gobhi Matar", "179"],
       ["Mix Veg", "179"],
