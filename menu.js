@@ -22,9 +22,9 @@ const menuCategories = [
   {
     name: "Snacks",
     items: [
-      ["Special Misal Pav (with papad, achar, dahi, salad)", "99"],
+      ["Special Misal Pav (with roasted papad, achar, dahi, salad)", "99"],
       ["Extra Pav (for Misal Pav)", "10"],
-      ["Pav Bhaji", "69"],
+      ["Pav Bhaji", "89"],
       ["Extra Pav (for Pav Bhaji)", "15"],
       ["Chhole Bhature (2 bhature)", "129"],
       ["Extra Bhatura/Chhole Bowl", "45/40"],
@@ -173,7 +173,7 @@ const menuCategories = [
       ["Aloo Bhurji", "179"],      
       ["Jeera Aloo", "189"],          
       ["Tamatar Chutney", "179"],  
-      ["Bhindi Masaa", "189"],
+      ["Bhindi Masala", "189"],
       ["Corn Palak", "189"],      
       ["Lehsuni Palak", "189"],
       ["Dum Aloo", "199"]
@@ -213,9 +213,33 @@ const menuCategories = [
     ]
   },
   {
+    name: "Tandoor",
+    items: [
+      ["Paneer Tikka (Classic Red Marinade)", "249"],
+      ["Paneer Malai Tikka", "299"],      
+      ["Paneer Haryali Tikka", "269"],
+      ["Paneer Lehsuni Tikka", "269"],
+      ["Paneer Thecha Tikka", "259"],
+      ["Paneer Achari Tikka", "259"],
+      ["Paneer Schezwan Tikka", "259"],     
+      ["Tandoori Aloo (Stuffed or Baby Potatoes)", "199"],
+      ["Tandoori Mushroom", "259"],
+      ["Tandoori Gobi (Spiced Cauliflower Florets)", "199"],
+      ["Tandoori Pineapple", "249"],
+      ["Plain Tandoori Roti", "25"],
+      ["Butter Tandoori Roti", "30"],
+      ["Plain Naan", "60"],
+      ["Butter Naan", "70"],
+      ["Butter Garlic Naan", "90"],
+      ["Plain Kulcha", "79"],
+      ["Masala Kulcha", "99"]
+    ]
+  },
+  {
     name: "Sweet Endings",
     items: [
       ["Sizzling Brownie with Ice Cream", "200"],
+      ["Sizzling Brownie without Ice Cream", "180"],
       ["Vanilla Ice Cream with Choco Chips (1 Scoop / 2 Scoops)", "40 / 65"],
       ["Rasgulla (2 pcs)", "50"]
     ]
