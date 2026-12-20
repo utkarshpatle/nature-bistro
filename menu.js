@@ -227,9 +227,9 @@ const menuCategories = [
       ["Tandoori Pineapple", "249"],
       ["Plain Tandoori Roti", "25"],
       ["Butter Tandoori Roti", "30"],
-      ["Plain Naan", "60"],
-      ["Butter Naan", "70"],
-      ["Butter Garlic Naan", "90"],
+      ["Plain Naan", "49"],
+      ["Butter Naan", "59"],
+      ["Butter Garlic Naan", "85"],
       ["Plain Kulcha", "79"],
       ["Masala Kulcha", "99"]
     ]
