@@ -1,5 +1,17 @@
 const menuCategories = [
   {
+    name: "New and Trending",
+    items: [
+      ["Hot Chocolate", "69"],
+      ["Kurkure Momos (6 pc)", "129"],
+      ["Fried Momos (6 pc)", "109"],
+      ["Steam Momos (6 pc)", "99"],
+      ["Cheese Corn Spring Rolls (4 pc)", "189"],
+      ["Mini Samosa (6 pc)", "129"],
+      ["Burgers (Coming Soon", "**"]
+    ]
+  },
+  {
     name: "Starters and Siders",
     items: [
       ["Roasted Papad", "30"],
